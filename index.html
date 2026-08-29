@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe App</title>
+</head>
+<body>
+    <h1>Recipe App</h1>
+    
+    <form onsubmit="getRecipe(); return false;">
+        <input type="text" id="searchRecipe" placeholder="Enter recipe name (e.g. Arrabiata)" />
+        <button type="submit">Search</button>
+    </form>
+
+    <div id="recipeContainer"></div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
